@@ -17,5 +17,5 @@ VirtualBox, Windows Server 2022, Windows 11, Microsoft 365 Admin Center, Action1
 
 ## Contact
 
-- LinkedIn: linkedin.com/in/dlagang  
+- LinkedIn: www.linkedin.com/in/dlagang
 - Email: dlawrence.lagang@gmail.com
